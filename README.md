@@ -22,6 +22,8 @@ My selected projects demonstrate practical implementation, reproducible evaluati
 | [MediTrack](https://github.com/Ahmed-Mohamed-610/meditrack-flutter) | Personal medicine and appointment organizer, with a fictional demo | Flutter · Dart |
 | [House Price Prediction](https://github.com/Ahmed-Mohamed-610/house-price-prediction) | Educational regression and a full-stack estimator, with dataset details in the repository | Python · FastAPI · React |
 | [Mail Lab](https://github.com/Ahmed-Mohamed-610/mail-lab) | Local SMTP/IMAP over TLS, interactive inbox and integration tests (team coursework) | Python · Networking |
+| [AWS Lambda Face Detection](https://github.com/Ahmed-Mohamed-610/aws-lambda-face-detection) | Event-driven S3 image annotation and six local tests; source-only coursework, no live cloud deployment | AWS Lambda · S3 · Python · OpenCV |
+| [FIFA Player Modeling](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling) | Validation-first regression and classification of game metadata; source-only evaluation, raw data excluded, not real-world scouting | Python · scikit-learn |
 
 The project repositories document their source, setup and limitations. These are educational projects; public demo data may be synthetic, and healthcare-themed interfaces are not clinical or diagnostic tools.
 
