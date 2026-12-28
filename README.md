@@ -2,9 +2,15 @@
 
 # Hi, I'm Ahmed Khater
 
-I'm a **Data Science student at Alexandria University, Egypt**, interested in turning data into practical, reproducible applications. I build machine learning experiments, computer vision tools, dashboards and software projects, with an emphasis on clear evaluation, usable interfaces and honest limitations.
+<img src="assets/profile.jpg" alt="Ahmed Khater" width="132" align="right">
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [Browse my repositories](https://github.com/Ahmed-Mohamed-610?tab=repositories)
+I'm studying **Data Science at Alexandria University (2024–2028)**, with a Computer Science major and an Intelligent Systems minor. I'm focused on solving practical problems through data analytics, business intelligence, machine learning and computer vision.
+
+My projects emphasize usable interfaces, reproducible evaluation and transparent limitations.
+
+[**Visit my portfolio**](https://ahmed-khater-datafolio.workspace-934913.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [Repositories](https://github.com/Ahmed-Mohamed-610?tab=repositories)
+
+<br clear="right">
 
 ## Selected projects
 
@@ -18,6 +24,14 @@ I'm a **Data Science student at Alexandria University, Egypt**, interested in tu
 | [Mail Lab](https://github.com/Ahmed-Mohamed-610/mail-lab) | Local SMTP/IMAP over TLS, interactive inbox and integration tests (team coursework) | Python · Networking |
 
 Each featured repository includes a project overview, setup commands, reproducibility notes and appropriate limitations. Public demo datasets may be synthetic; these projects are educational, not production certifications or clinical tools.
+
+## Experience & learning
+
+- **Digital Egypt Pioneers Initiative (DEPI)** — Completed the Data Analyst Specialist program and worked on practical analytics projects. My team investigated emergency-department workflows in Egypt with Power BI; this was an educational analytics project, not a clinically validated service.
+- **Information Technology Institute (ITI)** — AI and machine learning training and the CS50 summer program.
+- **CIB Egypt** — Generative AI summer internship, exploring applications in banking.
+- **Alexandria Petroleum Company & APRC** — Summer training focused on industrial operations and automation systems.
+- **Alexandria University** — Supported student and university events as a volunteer.
 
 ## Technical toolkit
 
