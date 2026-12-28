@@ -35,10 +35,17 @@ The project repositories document their source, setup and limitations. These are
 
 ## Technical toolkit
 
-- **Data & analytics:** Python, Pandas, NumPy, SQL, Power BI, Excel
-- **Machine learning:** scikit-learn, regression, classification, recommender systems, evaluation
-- **Computer vision:** OpenCV, Tesseract, document image processing
-- **Applications:** Streamlit, FastAPI, React, Flutter, Git
+- **Programming & databases:** Python, Java, SQL, Dart; object-oriented programming, data structures and problem solving
+- **Data analytics & BI:** Pandas, NumPy, Power BI, DAX, Excel, Tableau
+- **AI & machine learning:** scikit-learn, regression, classification, recommender systems, evaluation and validation; neural network, deep learning and generative AI foundations
+- **Applied computer vision:** OpenCV, Tesseract, document image processing
+- **Software development:** Flutter, FastAPI, React, Streamlit, Git
+
+## Academic interests & coursework
+
+- **Foundations:** Programming I/II, data structures & algorithms, object-oriented programming, discrete mathematics, linear algebra, probability & statistics
+- **Intelligent systems:** Optimization, introductory AI, neural networks, data mining and machine learning
+- **Current study:** Mobile programming, cloud computing, computer networks, AI platforms, modern control and computer vision
 
 ## Let's connect
 
