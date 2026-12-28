@@ -21,7 +21,7 @@ Based in **Alexandria, Egypt** · Open to internships and collaboration.
 
 | Featured projects | Interactive portfolio demos | Documented project tests |
 | :---: | :---: | :---: |
-| **8** | **3** | **138 passed** |
+| **8** | **3** | **140 passed** |
 | [Project case studies](https://ahmed-mohamed-610.github.io/portfolio/#projects) | [Try the live portfolio](https://ahmed-mohamed-610.github.io/portfolio/) | [Verification details](https://ahmed-mohamed-610.github.io/portfolio/#projects) |
 
 The test count reflects the latest documented review of the eight selected projects, not a measure of model accuracy or production readiness. Each repository links to its own source and verification evidence.
@@ -34,17 +34,17 @@ The test count reflects the latest documented review of the eight selected proje
 | **QuizArena** | Real-time multiplayer trivia, server-authoritative scoring and reconnect behavior. | [Code](https://github.com/Ahmed-Mohamed-610/quizarena) · [21 tests](https://github.com/Ahmed-Mohamed-610/quizarena/actions/runs/52359686910) |
 | **CinemaScope** | Sparse hybrid film recommendation, ranking metrics and offline retrieval evaluation. | [Code](https://github.com/Ahmed-Mohamed-610/cinemascope) · [16 tests](https://github.com/Ahmed-Mohamed-610/cinemascope/actions/runs/52359825995) |
 | **DocumentLens OCR** | Image enhancement, OCR, interactive workbench and CER/WER evaluation with ground truth. | [Code](https://github.com/Ahmed-Mohamed-610/documentlens-ocr) · [15 tests](https://github.com/Ahmed-Mohamed-610/documentlens-ocr/actions/runs/52359986617) |
-| **MediTrack** | Flutter personal organizer, responsive workflows and fictional-data demo. | [Code](https://github.com/Ahmed-Mohamed-610/meditrack-flutter) · [Demo](https://ahmed-mohamed-610.github.io/portfolio/demos/meditrack/) · [27 tests](https://github.com/Ahmed-Mohamed-610/meditrack-flutter/actions/runs/52360481752) |
+| **MediTrack** | Flutter personal organizer, responsive workflows and fictional-data demo. | [Code](https://github.com/Ahmed-Mohamed-610/meditrack-flutter) · [Demo](https://ahmed-mohamed-610.github.io/portfolio/demos/meditrack/) · [28 tests](https://github.com/Ahmed-Mohamed-610/meditrack-flutter/actions/runs/52397795469) |
 | **Ghar** | Full-stack FastAPI/React estimator and reproducible synthetic-data regression. | [Code](https://github.com/Ahmed-Mohamed-610/house-price-prediction) · [26 tests](https://github.com/Ahmed-Mohamed-610/house-price-prediction/actions/runs/52360289492) |
-| **FIFA Player Modeling** | Validation-first regression and classification of game metadata with group-disjoint data splits. | [Code](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling) · [11 tests](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling/actions/runs/52359814829) |
+| **FIFA Player Modeling** | Validation-first regression and classification of game metadata with group-disjoint data splits. | [Code](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling) · [12 tests](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling/actions/runs/52397725406) |
 | **Emergency Department Optimization in Egypt** | DEPI team analytics case study with five original dashboard views and aggregate figures. | [Case study](https://github.com/Ahmed-Mohamed-610/Smart-Triage-Egypt/tree/main/docs/depi-dashboard) · [Report explorer](https://ahmed-mohamed-610.github.io/portfolio/demos/depi-report/) · [3 tests](https://github.com/Ahmed-Mohamed-610/Smart-Triage-Egypt/actions/runs/52360072072) |
 
-DocumentLens and the DEPI dashboard are team work; see the linked repositories for source credits. The latter is a report explorer, not the original live Power BI service or a clinical tool. Educational model and demo limitations are documented in each project.
+DocumentLens and the DEPI dashboard are team projects. The linked repositories credit contributors. The DEPI explorer presents five original screenshots for operational analysis only. Educational model and demo limitations are documented in each project.
 
 ### More technical projects
 
 - [**MLflow Model Selection & Registry**](https://github.com/Ahmed-Mohamed-610/mlflow-model-selection) — reproducible experiment tracking, validation-first selection, model registry and offline benchmark.
-- [**Explainable AI · Responsibility Audit**](https://github.com/Ahmed-Mohamed-610/explainable-ai-shap) — held-out model evaluation, TreeSHAP and aggregate group metrics · [Interactive aggregate report](https://ahmed-mohamed-610.github.io/explainable-ai-shap/).
+- [**Explainable AI · Responsibility Audit**](https://github.com/Ahmed-Mohamed-610/explainable-ai-shap) — TreeSHAP and aggregate group metrics with documented overlap between the original training and evaluation splits · [Interactive aggregate report](https://ahmed-mohamed-610.github.io/explainable-ai-shap/).
 - [**Smart Habit Tracker**](https://github.com/Ahmed-Mohamed-610/smart-habit-tracker) — local-first Flutter app with SQLite, habit CRUD and weekly insights · [Web demo](https://ahmed-mohamed-610.github.io/smart-habit-tracker/).
 - [**Student Performance Studio**](https://github.com/Ahmed-Mohamed-610/student-performance-studio) — ML comparison on fictional study scenarios.
 - [**Mail Lab**](https://github.com/Ahmed-Mohamed-610/mail-lab) — collaborative networking coursework with a local SMTP, IMAP and TLS lab.
