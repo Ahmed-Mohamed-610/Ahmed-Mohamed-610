@@ -8,7 +8,7 @@ I study **Computer Science (Intelligent Systems)** and focus on applied artifici
 
 My selected projects demonstrate practical implementation, reproducible evaluation and honest discussion of limitations.
 
-[**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/) · [**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**GitHub repositories**](https://github.com/Ahmed-Mohamed-610?tab=repositories)
+[**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/) · [**CV (PDF)**](https://ahmed-mohamed-610.github.io/portfolio/Ahmed_Khater_CV.pdf) · [**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**GitHub repositories**](https://github.com/Ahmed-Mohamed-610?tab=repositories)
 
 <br clear="right">
 
