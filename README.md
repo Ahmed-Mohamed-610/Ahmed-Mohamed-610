@@ -8,7 +8,7 @@ I'm studying **Data Science at Alexandria University (2024–2028)**, with a Com
 
 My projects emphasize usable interfaces, reproducible evaluation and transparent limitations.
 
-[**Visit my portfolio**](https://ahmed-khater-datafolio.workspace-934913.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [Repositories](https://github.com/Ahmed-Mohamed-610?tab=repositories)
+[**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/) · [**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**GitHub repositories**](https://github.com/Ahmed-Mohamed-610?tab=repositories)
 
 <br clear="right">
 
@@ -42,4 +42,6 @@ Each featured repository includes a project overview, setup commands, reproducib
 
 ## Let's connect
 
-I'm interested in learning, internships and collaboration on data science and applied machine learning projects. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/).
+I'm interested in learning, internships and collaboration on data science and applied machine learning projects.
+
+[**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/)
