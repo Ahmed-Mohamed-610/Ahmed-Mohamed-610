@@ -1,10 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ahmed Khater, Intelligent Systems and Machine Learning">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1221"/><stop offset="1" stop-color="#162849"/></linearGradient><linearGradient id="accent" x2="1" y2="0"><stop stop-color="#62a8ff"/><stop offset="1" stop-color="#62e1cb"/></linearGradient></defs>
-<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-<g stroke="#5c9def" stroke-width="1" opacity=".15"><path d="M760 0v320m60-320v320m60-320v320m60-320v320m60-320v320m60-320v320m60-320v320M730 60h470M730 120h470M730 180h470M730 240h470M730 300h470"/></g>
-<g fill="none" stroke="url(#accent)" stroke-width="3"><path d="m760 232 90-46 82 18 83-82 80 19 75-74"/><circle cx="850" cy="186" r="7" fill="#162849"/><circle cx="932" cy="204" r="7" fill="#162849"/><circle cx="1015" cy="122" r="7" fill="#162849"/><circle cx="1095" cy="141" r="7" fill="#162849"/></g>
-<rect x="58" y="57" width="66" height="5" rx="2.5" fill="url(#accent)"/>
-<text x="58" y="108" font-family="Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="3" fill="#91b9eb">INTELLIGENT SYSTEMS · AI</text>
-<text x="55" y="190" font-family="Arial, sans-serif" font-size="70" font-weight="700" fill="#f4f8ff">Ahmed Khater<tspan fill="#62a8ff">.</tspan></text>
-<text x="60" y="247" font-family="Arial, sans-serif" font-size="27" fill="#c4d6f0">AI · Machine Learning · Data Analytics</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmed Khater — Intelligent Systems | AI &amp; Machine Learning</title>
+  <desc id="desc">A dark navy personal brand banner with a stylized AK monogram and an abstract electric-blue wave.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030817"/><stop offset=".54" stop-color="#07152b"/><stop offset="1" stop-color="#07101e"/></linearGradient>
+    <radialGradient id="ambient" cx=".75" cy=".52" r=".72"><stop stop-color="#125ab4" stop-opacity=".23"/><stop offset="1" stop-color="#081125" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1769ef"/><stop offset=".48" stop-color="#49deff"/><stop offset="1" stop-color="#a4f9ff"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#186fea" stop-opacity="0"/><stop offset=".40" stop-color="#176afa" stop-opacity=".72"/><stop offset=".75" stop-color="#35dcff"/><stop offset="1" stop-color="#1962ed" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1=".4" x2="1" y2=".6"><stop stop-color="#256be4" stop-opacity=".04"/><stop offset=".54" stop-color="#1e8be8" stop-opacity=".2"/><stop offset="1" stop-color="#49e7ff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="divider" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#42e9ff" stop-opacity="0"/><stop offset=".48" stop-color="#47d9ff" stop-opacity=".8"/><stop offset="1" stop-color="#42e9ff" stop-opacity="0"/></linearGradient>
+    <pattern id="mesh" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M0 56V0H56" fill="none" stroke="#a5ceff" stroke-width=".7" stroke-opacity=".065"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="0" y="0" width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="320" fill="url(#background)"/>
+    <rect width="1200" height="320" fill="url(#ambient)"/>
+    <rect x="650" width="550" height="320" fill="url(#mesh)" opacity=".75"/>
+    <!-- Abstract light ribbon, not a data visualization. -->
+    <g transform="translate(60 0)">
+    <path d="M670 365C798 232 852 240 906 188S952 46 1120 23 1252 127 1280 42V335Z" fill="url(#fade)"/>
+    <g fill="none" stroke="url(#flow)" stroke-linecap="round">
+      <path d="M641 365C781 311 827 240 894 206S973 76 1100 83 1232 170 1302 92" stroke-width="40" opacity=".055"/>
+      <path d="M641 365C781 311 827 240 894 206S973 76 1100 83 1232 170 1302 92" stroke-width="17" opacity=".12"/>
+      <path d="M641 365C781 311 827 240 894 206S973 76 1100 83 1232 170 1302 92" stroke-width="4.2" opacity=".82"/>
+      <path d="M662 352C789 303 843 248 903 216S981 94 1104 100 1222 182 1284 106" stroke-width="1.6" opacity=".75"/>
+      <path d="M670 378C776 322 824 271 904 231S987 111 1112 116 1231 194 1299 127" stroke-width="2.4" opacity=".62"/>
+      <path d="M655 321C787 274 820 211 883 187S958 62 1087 65 1214 142 1294 74" stroke-width="1.3" opacity=".55"/>
+      <path d="M676 305C776 268 815 199 884 166S962 42 1097 50 1212 130 1280 52" stroke-width="1.5" opacity=".38"/>
+      <path d="M696 375C798 333 857 281 913 250S1001 126 1118 133 1235 207 1291 150" stroke-width="1.1" opacity=".43"/>
+      <path d="M690 292C786 240 817 183 885 148S983 21 1109 40 1226 115 1281 34" stroke-width=".9" opacity=".27"/>
+    </g>
+    <path d="M902 214C945 200 955 148 982 124" stroke="#b4f6ff" stroke-width="1.1" stroke-linecap="round" opacity=".58" fill="none"/>
+    </g>
+    <!-- Custom letter geometry; no external font or script needed. -->
+    <g transform="translate(68 85)">
+      <rect x="0" y="0" width="164" height="150" rx="20" fill="#061123" stroke="#426ca1" stroke-opacity=".4"/>
+      <path d="M25 105L55 40H66L96 105M40 80H80" fill="none" stroke="url(#cyan)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M101 40V105M103 77L137 40M104 75L139 105" fill="none" stroke="#f0f8ff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M26 128H138" stroke="url(#cyan)" stroke-width="2" stroke-linecap="round" opacity=".68"/>
+    </g>
+    <rect x="266" y="66" width="1.5" height="188" fill="url(#divider)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="306" y="141" font-size="70" font-weight="700" letter-spacing="-1.7" fill="#f2f7ff">Ahmed Khater<tspan fill="#63e6ff">.</tspan></text>
+      <text x="309" y="184" font-size="30" font-weight="600" letter-spacing=".1" fill="#8be9ff">Intelligent Systems <tspan fill="#66819f">|</tspan> AI &amp; Machine Learning</text>
+      <text x="311" y="224" font-size="24" fill="#a9bedb">Software Engineering <tspan fill="#58baff">·</tspan> Data Analytics</text>
+    </g>
+    <rect x="309" y="249" width="98" height="3" rx="1.5" fill="url(#cyan)" opacity=".85"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#6b9ad7" stroke-opacity=".27"/>
 </svg>
