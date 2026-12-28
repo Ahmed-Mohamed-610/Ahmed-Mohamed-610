@@ -1,12 +1,12 @@
-<p align="center"><img src="assets/header.svg" alt="Ahmed Khater — Data Science, Machine Learning and Computer Vision" width="100%"></p>
+<p align="center"><img src="assets/header.svg" alt="Ahmed Khater — Intelligent Systems, AI and Machine Learning" width="100%"></p>
 
 # Hi, I'm Ahmed Khater
 
 <img src="assets/profile.jpg" alt="Ahmed Khater" width="132" align="right">
 
-I'm studying **Data Science at Alexandria University (2024–2028)**, with a Computer Science major and an Intelligent Systems minor. I'm focused on solving practical problems through data analytics, business intelligence, machine learning and computer vision.
+I study **Computer Science (Intelligent Systems)** and focus on applied artificial intelligence, machine learning, data analytics and software development. I enjoy taking a project from understanding the problem to preparing data, building an interface and testing the result.
 
-My projects emphasize usable interfaces, reproducible evaluation and transparent limitations.
+My selected projects demonstrate practical implementation, reproducible evaluation and honest discussion of limitations.
 
 [**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/) · [**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**GitHub repositories**](https://github.com/Ahmed-Mohamed-610?tab=repositories)
 
@@ -20,18 +20,16 @@ My projects emphasize usable interfaces, reproducible evaluation and transparent
 | [DocumentLens OCR](https://github.com/Ahmed-Mohamed-610/documentlens-ocr) | Document enhancement, OCR evaluation and interactive workbench (team coursework) | OpenCV · Tesseract · Python |
 | [Student Performance Studio](https://github.com/Ahmed-Mohamed-610/student-performance-studio) | Educational regression and classification with split-aware preprocessing | scikit-learn · Streamlit |
 | [MediTrack](https://github.com/Ahmed-Mohamed-610/meditrack-flutter) | Personal medicine and appointment organizer, with a fictional demo | Flutter · Dart |
-| [House Price Prediction](https://github.com/Ahmed-Mohamed-610/house-price-prediction) | Educational regression with synthetic data and a full-stack estimator | Python · FastAPI · React |
+| [House Price Prediction](https://github.com/Ahmed-Mohamed-610/house-price-prediction) | Educational regression and a full-stack estimator, with dataset details in the repository | Python · FastAPI · React |
 | [Mail Lab](https://github.com/Ahmed-Mohamed-610/mail-lab) | Local SMTP/IMAP over TLS, interactive inbox and integration tests (team coursework) | Python · Networking |
 
-Each featured repository includes a project overview, setup commands, reproducibility notes and appropriate limitations. Public demo datasets may be synthetic; these projects are educational, not production certifications or clinical tools.
+The project repositories document their source, setup and limitations. These are educational projects; public demo data may be synthetic, and healthcare-themed interfaces are not clinical or diagnostic tools.
 
 ## Experience & learning
 
-- **Digital Egypt Pioneers Initiative (DEPI)** — Completed the Data Analyst Specialist program and worked on practical analytics projects. My team investigated emergency-department workflows in Egypt with Power BI; this was an educational analytics project, not a clinically validated service.
-- **Information Technology Institute (ITI)** — AI and machine learning training and the CS50 summer program.
-- **CIB Egypt** — Generative AI summer internship, exploring applications in banking.
-- **Alexandria Petroleum Company & APRC** — Summer training focused on industrial operations and automation systems.
-- **Alexandria University** — Supported student and university events as a volunteer.
+- **Digital Egypt Pioneers Initiative (DEPI)** — Data analysis training, including data preparation, spreadsheet analysis and Power BI reporting.
+- **Information Technology Institute (ITI)** — AI and machine learning training.
+- **Alexandria Petroleum Company** — Summer industrial training, including exposure to operations and cybersecurity.
 
 ## Technical toolkit
 
@@ -42,6 +40,6 @@ Each featured repository includes a project overview, setup commands, reproducib
 
 ## Let's connect
 
-I'm interested in learning, internships and collaboration on data science and applied machine learning projects.
+I'm interested in internships and collaboration in artificial intelligence, applied machine learning, data analytics and software development.
 
 [**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/)
