@@ -16,14 +16,21 @@ My selected projects demonstrate practical implementation, reproducible evaluati
 
 | Project | What it demonstrates | Stack |
 | :--- | :--- | :--- |
+| [QuizArena](https://github.com/Ahmed-Mohamed-610/quizarena) | Real-time room-based multiplayer trivia, verified two-player game and reconnect behavior | Flask · Socket.IO · SQLite |
+| [AI Puzzle Studio](https://github.com/Ahmed-Mohamed-610/ai-puzzle-studio) | Graph search and Sudoku constraint solver with a verified [interactive demo](https://ahmed-mohamed-610.github.io/portfolio/demos/ai-puzzle-studio/) | Python · JavaScript · A* · CSP |
 | [CinemaScope](https://github.com/Ahmed-Mohamed-610/cinemascope) | Hybrid movie recommendations and held-out evaluation | Python · Streamlit · SciPy |
 | [DocumentLens OCR](https://github.com/Ahmed-Mohamed-610/documentlens-ocr) | Document enhancement, OCR evaluation and interactive workbench (team coursework) | OpenCV · Tesseract · Python |
-| [Student Performance Studio](https://github.com/Ahmed-Mohamed-610/student-performance-studio) | Educational regression and classification with split-aware preprocessing | scikit-learn · Streamlit |
 | [MediTrack](https://github.com/Ahmed-Mohamed-610/meditrack-flutter) | Personal medicine and appointment organizer, with a fictional demo | Flutter · Dart |
 | [House Price Prediction](https://github.com/Ahmed-Mohamed-610/house-price-prediction) | Educational regression and a full-stack estimator, with dataset details in the repository | Python · FastAPI · React |
-| [Mail Lab](https://github.com/Ahmed-Mohamed-610/mail-lab) | Local SMTP/IMAP over TLS, interactive inbox and integration tests (team coursework) | Python · Networking |
 | [Emergency Department Optimization in Egypt (DEPI)](https://lnkd.in/p/e2RbPT2v) | Team case study of emergency-department operations using a constructed dataset informed by site visits; Smart Triage UI concept, not clinical advice. Team: Mohamed Attia, Ahmed Khater, Seif El-Sabaa and Ahmed Shebl | Power BI · Data Analytics · Data Visualization |
 | [FIFA Player Modeling](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling) | Validation-first regression and classification of game metadata; source-only evaluation, raw data excluded, not real-world scouting | Python · scikit-learn |
+
+### More technical projects
+
+- [MLflow Model Selection & Registry](https://github.com/Ahmed-Mohamed-610/mlflow-model-selection) — validation-first experiment tracking, model registry, reproducibility and CPU batching; offline educational benchmark.
+- [Explainable AI · Responsibility Audit](https://github.com/Ahmed-Mohamed-610/explainable-ai-shap) — held-out evaluation and SHAP interpretation on a public benchmark; [aggregate interactive report](https://ahmed-mohamed-610.github.io/explainable-ai-shap/).
+- [Smart Habit Tracker](https://github.com/Ahmed-Mohamed-610/smart-habit-tracker) — responsive Flutter app with daily CRUD, weekly insights, local storage and automated tests.
+- [Student Performance Studio](https://github.com/Ahmed-Mohamed-610/student-performance-studio) · [Mail Lab](https://github.com/Ahmed-Mohamed-610/mail-lab) — earlier verified coursework and systems labs.
 
 The project repositories document their source, setup and limitations. These are educational projects; public demo data may be synthetic, and healthcare-themed interfaces are not clinical or diagnostic tools.
 
@@ -37,9 +44,9 @@ The project repositories document their source, setup and limitations. These are
 
 - **Programming & databases:** Python, Java, SQL, Dart; object-oriented programming, data structures and problem solving
 - **Data analytics & BI:** Pandas, NumPy, Power BI, DAX, Excel, Tableau
-- **AI & machine learning:** scikit-learn, regression, classification, recommender systems, evaluation and validation; neural network, deep learning and generative AI foundations
+- **AI & machine learning:** scikit-learn, regression, classification, recommender systems, evaluation and validation, MLflow experiment tracking, SHAP, graph search and constraint satisfaction; neural network, deep learning and generative AI foundations
 - **Applied computer vision:** OpenCV, Tesseract, document image processing
-- **Software development:** Flutter, FastAPI, React, Streamlit, Git
+- **Software development:** Flutter, FastAPI, Flask, Socket.IO, React, Streamlit, Git
 
 ## Academic interests & coursework
 
