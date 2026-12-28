@@ -1,61 +1,77 @@
-<p align="center"><img src="assets/header.svg" alt="Ahmed Khater — Intelligent Systems, AI and Machine Learning" width="100%"></p>
+<p align="center"><img src="assets/header.svg" width="100%" alt="Ahmed Khater — Intelligent Systems, AI & Machine Learning, Software Engineering and Data Analytics"></p>
 
-# Hi, I'm Ahmed Khater
+<h1 align="center">Ahmed Khater</h1>
+<p align="center"><strong>Intelligent Systems · Applied AI &amp; ML · Software Engineering · Data Analytics</strong></p>
 
-<img src="assets/profile.jpg" alt="Ahmed Khater" width="132" align="right">
+<p align="center">
+  <a href="https://ahmed-mohamed-610.github.io/portfolio/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://ahmed-mohamed-610.github.io/portfolio/Ahmed_Khater_CV.pdf"><strong>Download CV</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:ahmedkhater610@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
+  <a href="https://wa.me/201069056813"><strong>WhatsApp</strong></a>
+</p>
 
-I study **Computer Science (Intelligent Systems)** and focus on applied artificial intelligence, machine learning, data analytics and software development. I enjoy taking a project from understanding the problem to preparing data, building an interface and testing the result.
+## About me
 
-My selected projects demonstrate practical implementation, reproducible evaluation and honest discussion of limitations.
+I'm focused on intelligent systems and practical software: from understanding a problem and working with data to building an interface, evaluating a model and testing the result. I value reproducible experiments, clear documentation and honest evidence of what each project can do.
 
-[**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/) · [**CV (PDF)**](https://ahmed-mohamed-610.github.io/portfolio/Ahmed_Khater_CV.pdf) · [**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**GitHub repositories**](https://github.com/Ahmed-Mohamed-610?tab=repositories)
+Based in **Alexandria, Egypt** · Open to internships and collaboration.
 
-<br clear="right">
+## Explore my work
 
-## Selected projects
+| Featured projects | Interactive portfolio demos | Documented project tests |
+| :---: | :---: | :---: |
+| **8** | **3** | **138 passed** |
+| [Project case studies](https://ahmed-mohamed-610.github.io/portfolio/#projects) | [Try the live portfolio](https://ahmed-mohamed-610.github.io/portfolio/) | [Verification details](https://ahmed-mohamed-610.github.io/portfolio/#projects) |
 
-| Project | What it demonstrates | Stack |
+The test count reflects the latest documented review of the eight selected projects, not a measure of model accuracy or production readiness. Each repository links to its own source and verification evidence.
+
+## Featured projects
+
+| Project | What it demonstrates | Explore |
 | :--- | :--- | :--- |
-| [QuizArena](https://github.com/Ahmed-Mohamed-610/quizarena) | Real-time room-based multiplayer trivia, verified two-player game and reconnect behavior | Flask · Socket.IO · SQLite |
-| [AI Puzzle Studio](https://github.com/Ahmed-Mohamed-610/ai-puzzle-studio) | Graph search and Sudoku constraint solver with a verified [interactive demo](https://ahmed-mohamed-610.github.io/portfolio/demos/ai-puzzle-studio/) | Python · JavaScript · A* · CSP |
-| [CinemaScope](https://github.com/Ahmed-Mohamed-610/cinemascope) | Hybrid movie recommendations and held-out evaluation | Python · Streamlit · SciPy |
-| [DocumentLens OCR](https://github.com/Ahmed-Mohamed-610/documentlens-ocr) | Document enhancement, OCR evaluation and interactive workbench (team coursework) | OpenCV · Tesseract · Python |
-| [MediTrack](https://github.com/Ahmed-Mohamed-610/meditrack-flutter) | Personal medicine and appointment organizer, with a fictional demo | Flutter · Dart |
-| [House Price Prediction](https://github.com/Ahmed-Mohamed-610/house-price-prediction) | Educational regression and a full-stack estimator, with dataset details in the repository | Python · FastAPI · React |
-| [Emergency Department Optimization in Egypt (DEPI)](https://lnkd.in/p/e2RbPT2v) | Team case study of emergency-department operations using a constructed dataset informed by site visits; Smart Triage UI concept, not clinical advice. Team: Mohamed Attia, Ahmed Khater, Seif El-Sabaa and Ahmed Shebl | Power BI · Data Analytics · Data Visualization |
-| [FIFA Player Modeling](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling) | Validation-first regression and classification of game metadata; source-only evaluation, raw data excluded, not real-world scouting | Python · scikit-learn |
+| **AI Puzzle Studio** | BFS, DFS, A* and Sudoku constraint solving, animated search and measured performance. | [Code](https://github.com/Ahmed-Mohamed-610/ai-puzzle-studio) · [Demo](https://ahmed-mohamed-610.github.io/portfolio/demos/ai-puzzle-studio/) · [19 tests](https://github.com/Ahmed-Mohamed-610/ai-puzzle-studio/actions/runs/52359630018) |
+| **QuizArena** | Real-time multiplayer trivia, server-authoritative scoring and reconnect behavior. | [Code](https://github.com/Ahmed-Mohamed-610/quizarena) · [21 tests](https://github.com/Ahmed-Mohamed-610/quizarena/actions/runs/52359686910) |
+| **CinemaScope** | Sparse hybrid film recommendation, ranking metrics and offline retrieval evaluation. | [Code](https://github.com/Ahmed-Mohamed-610/cinemascope) · [16 tests](https://github.com/Ahmed-Mohamed-610/cinemascope/actions/runs/52359825995) |
+| **DocumentLens OCR** | Image enhancement, OCR, interactive workbench and CER/WER evaluation with ground truth. | [Code](https://github.com/Ahmed-Mohamed-610/documentlens-ocr) · [15 tests](https://github.com/Ahmed-Mohamed-610/documentlens-ocr/actions/runs/52359986617) |
+| **MediTrack** | Flutter personal organizer, responsive workflows and fictional-data demo. | [Code](https://github.com/Ahmed-Mohamed-610/meditrack-flutter) · [Demo](https://ahmed-mohamed-610.github.io/portfolio/demos/meditrack/) · [27 tests](https://github.com/Ahmed-Mohamed-610/meditrack-flutter/actions/runs/52360481752) |
+| **Ghar** | Full-stack FastAPI/React estimator and reproducible synthetic-data regression. | [Code](https://github.com/Ahmed-Mohamed-610/house-price-prediction) · [26 tests](https://github.com/Ahmed-Mohamed-610/house-price-prediction/actions/runs/52360289492) |
+| **FIFA Player Modeling** | Validation-first regression and classification of game metadata with group-disjoint data splits. | [Code](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling) · [11 tests](https://github.com/Ahmed-Mohamed-610/fifa-player-modeling/actions/runs/52359814829) |
+| **Emergency Department Optimization in Egypt** | DEPI team analytics case study with five original dashboard views and aggregate figures. | [Case study](https://github.com/Ahmed-Mohamed-610/Smart-Triage-Egypt/tree/main/docs/depi-dashboard) · [Report explorer](https://ahmed-mohamed-610.github.io/portfolio/demos/depi-report/) · [3 tests](https://github.com/Ahmed-Mohamed-610/Smart-Triage-Egypt/actions/runs/52360072072) |
+
+DocumentLens and the DEPI dashboard are team work; see the linked repositories for source credits. The latter is a report explorer, not the original live Power BI service or a clinical tool. Educational model and demo limitations are documented in each project.
 
 ### More technical projects
 
-- [MLflow Model Selection & Registry](https://github.com/Ahmed-Mohamed-610/mlflow-model-selection) — validation-first experiment tracking, model registry, reproducibility and CPU batching; offline educational benchmark.
-- [Explainable AI · Responsibility Audit](https://github.com/Ahmed-Mohamed-610/explainable-ai-shap) — held-out evaluation and SHAP interpretation on a public benchmark; [aggregate interactive report](https://ahmed-mohamed-610.github.io/explainable-ai-shap/).
-- [Smart Habit Tracker](https://github.com/Ahmed-Mohamed-610/smart-habit-tracker) — responsive Flutter app with daily CRUD, weekly insights, local storage and automated tests.
-- [Student Performance Studio](https://github.com/Ahmed-Mohamed-610/student-performance-studio) · [Mail Lab](https://github.com/Ahmed-Mohamed-610/mail-lab) — earlier verified coursework and systems labs.
+- [**MLflow Model Selection & Registry**](https://github.com/Ahmed-Mohamed-610/mlflow-model-selection) — reproducible experiment tracking, validation-first selection, model registry and offline benchmark.
+- [**Explainable AI · Responsibility Audit**](https://github.com/Ahmed-Mohamed-610/explainable-ai-shap) — held-out model evaluation, TreeSHAP and aggregate group metrics · [Interactive aggregate report](https://ahmed-mohamed-610.github.io/explainable-ai-shap/).
+- [**Smart Habit Tracker**](https://github.com/Ahmed-Mohamed-610/smart-habit-tracker) — local-first Flutter app with SQLite, habit CRUD and weekly insights · [Web demo](https://ahmed-mohamed-610.github.io/smart-habit-tracker/).
+- [**Student Performance Studio**](https://github.com/Ahmed-Mohamed-610/student-performance-studio) — ML comparison on fictional study scenarios.
+- [**Mail Lab**](https://github.com/Ahmed-Mohamed-610/mail-lab) — collaborative networking coursework with a local SMTP, IMAP and TLS lab.
 
-The project repositories document their source, setup and limitations. These are educational projects; public demo data may be synthetic, and healthcare-themed interfaces are not clinical or diagnostic tools.
-
-## Experience & learning
-
-- **Digital Egypt Pioneers Initiative (DEPI)** — Data analysis training, including data preparation, spreadsheet analysis and Power BI reporting.
-- **Information Technology Institute (ITI)** — AI and machine learning training.
-- **Alexandria Petroleum Company** — Summer industrial training, including exposure to operations and cybersecurity.
+[View all repositories →](https://github.com/Ahmed-Mohamed-610?tab=repositories)
 
 ## Technical toolkit
 
-- **Programming & databases:** Python, Java, SQL, Dart; object-oriented programming, data structures and problem solving
-- **Data analytics & BI:** Pandas, NumPy, Power BI, DAX, Excel, Tableau
-- **AI & machine learning:** scikit-learn, regression, classification, recommender systems, evaluation and validation, MLflow experiment tracking, SHAP, graph search and constraint satisfaction; neural network, deep learning and generative AI foundations
-- **Applied computer vision:** OpenCV, Tesseract, document image processing
-- **Software development:** Flutter, FastAPI, Flask, Socket.IO, React, Streamlit, Git
+| Discipline | Tools and concepts |
+| :--- | :--- |
+| AI & ML | Python, scikit-learn, MLflow, SHAP, model evaluation, graph search, constraint satisfaction |
+| Data & BI | SQL, Pandas, NumPy, Power BI, Power Query, DAX, Excel, Tableau |
+| Software | Java, Dart, Flutter, JavaScript, TypeScript, React, FastAPI, Flask, Socket.IO, Streamlit |
+| Computer vision | OpenCV, Tesseract, document image processing |
+| Foundations | OOP, data structures, algorithms, databases, probability, statistics and Git |
 
-## Academic interests & coursework
+## Experience & academic focus
 
-- **Foundations:** Programming I/II, data structures & algorithms, object-oriented programming, discrete mathematics, linear algebra, probability & statistics
-- **Intelligent systems:** Optimization, introductory AI, neural networks, data mining and machine learning
-- **Current study:** Mobile programming, cloud computing, computer networks, AI platforms, modern control and computer vision
+- **DEPI / MCIT** — Data analysis training: preparation, exploration, visualization and BI reporting.
+- **Information Technology Institute (ITI)** — AI and machine learning training.
+- **Alexandria Petroleum Company** — Summer industrial training, operations and cybersecurity exposure.
+- **Academic focus:** Intelligent Systems, software development, cloud computing, computer vision, neural networks and machine learning.
 
-## Let's connect
+## Connect
 
-I'm interested in internships and collaboration in artificial intelligence, applied machine learning, data analytics and software development.
-
-[**Gmail**](mailto:ahmedkhater610@gmail.com) · [**WhatsApp**](https://wa.me/201069056813) · [**LinkedIn**](https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/) · [**Portfolio**](https://ahmed-mohamed-610.github.io/portfolio/)
+<p align="center">
+  <a href="https://ahmed-mohamed-610.github.io/portfolio/">Portfolio &amp; case studies</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:ahmedkhater610@gmail.com">Email me</a>
+</p>
